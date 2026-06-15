@@ -1,0 +1,15 @@
+# Ambientes virtuais
+.venv/
+.venv311/
+
+# Datasets baixados do Roboflow
+EPI-2/
+*.pt
+
+# Resultados de treino/predição
+runs/
+ImagensTeste/
+
+# Outros
+__pycache__/
+tempCodeRunnerFile.py
